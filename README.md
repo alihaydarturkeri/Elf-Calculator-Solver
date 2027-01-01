@@ -16,7 +16,6 @@ My work on Kaggle Santa 2026: reach every target number with as few operations a
 | `elf_16.py`, my Python heuristic | 212,753 |
 | Final submission | 183,387 |
 
-The final score came from a faster C++ version of `solver.py`, merged with the heuristic results. `solver.py` and the C++ version were written with AI assistance.
 
 ## Run
 
